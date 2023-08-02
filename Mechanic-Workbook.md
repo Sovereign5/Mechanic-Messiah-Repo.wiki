@@ -1,0 +1,5 @@
+I hope to use the Mechanics skill in a much more versatile way than basegame Project Zomboid currently does. Unfortunately the skill itself is painful to level, requiring a single player to dismantle entire parking lots of vehicles. I feel this method is both time-consuming and unrewarding. That's where the Mechanic Workbook comes in.
+
+# The Mechanics Workbook
+
+The Mechanic Workbook spawns in living rooms, post offices, book stores, and libraries. Once found, you can take a wrench, 2 metal scraps, and an engine part to start earning XP. The process rewards you some Mechanic XP and gives back 1 metal scrap. It is highly recommended to read a Mechanics skillbook prior to starting to tinker, since the XP is not high and you can easily use a lot of your engine parts. Keep in mind that in order to salvage Spare Engine Parts, you need to be level 4 in Mechanics already. There are plans in the future to create a method for making Spare Vehicle Parts through Metalworking to allow for an alternative to getting these parts.
